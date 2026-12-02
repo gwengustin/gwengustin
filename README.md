@@ -1,5 +1,6 @@
 ## Hello (:
 [Website](https://gwengustin.ch/) (last update 02.2026)
+
 [LinkedIn profile](https://www.linkedin.com/in/gwenaelle-gustin/)
 
 <!--
