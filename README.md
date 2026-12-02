@@ -1,6 +1,6 @@
 ## Hey ! 👋
 - [Website ➡️](https://gwengustin.ch/)
-- [LinkedIn profile ➡️](https://www.linkedin.com/in/gwena%C3%ABlle-gustin-09a228194/)
+- [LinkedIn profile ➡️](https://www.linkedin.com/in/gwenaelle-gustin/)
 
 <!--
 **gwenaellegustin/gwenaellegustin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
